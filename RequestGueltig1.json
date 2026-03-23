@@ -1,0 +1,127 @@
+{
+  "description": "Ein Beispiel, welches zu einer erfolgreichen Berechnung führt.",
+  "value": {
+    "berechnungsdatum": "2020-12-02",
+    "interessent": {
+      "geschlecht": "MAENNLICH",
+      "geburtsdatum": "1980-01-02",
+      "renteneintrittsalter": 67,
+      "wohnsitz": "DE_NW",
+      "kirchensteuer": true,
+      "freiwilligVersichertImRentenbezug": false,
+      "familienstand": "VERHEIRATET",
+      "arbeitsverhaeltnisse": [
+        {
+          "einnahmen": "EUR 30000",
+          "beruflicherStatus": "ARBEITNEHMER",
+          "beschaeftigungsort": "SAARLAND",
+          "rentenversicherungspflicht": true
+        }
+      ]
+    },
+    "absicherungInteressent": {
+      "gesetzlicheRentenversicherung": {
+        "berechnungsart": "SCHAETZUNG",
+        "altersrente": "EUR 0",
+        "erwerbsminderungsrente": "EUR 0",
+        "entgeltpunkte": 0,
+        "stand": null
+      },
+      "krankenversicherung": {
+        "beitragssatz": 15.5,
+        "artDerVersicherung": "GESETZLICH"
+      }
+    },
+    "vorgabenInteressent": {
+      "zahlweise": "MONATLICH",
+      "beitrag": "EUR 400"
+    },
+    "partner": {
+      "geschlecht": "WEIBLICH",
+      "geburtsdatum": "1989-01-02",
+      "renteneintrittsalter": 67,
+      "wohnsitz": "DE_NW",
+      "kirchensteuer": false,
+      "freiwilligVersichertImRentenbezug": false,
+      "familienstand": "VERHEIRATET",
+      "arbeitsverhaeltnisse": [
+        {
+          "einnahmen": "EUR 30000",
+          "beruflicherStatus": "ARBEITNEHMER",
+          "beschaeftigungsort": "SAARLAND",
+          "rentenversicherungspflicht": true
+        }
+      ]
+    },
+    "absicherungPartner": {
+      "gesetzlicheRentenversicherung": {
+        "berechnungsart": "SCHAETZUNG",
+        "altersrente": "EUR 0",
+        "erwerbsminderungsrente": "EUR 0",
+        "entgeltpunkte": 0,
+        "stand": null
+      },
+      "krankenversicherung": {
+        "beitragssatz": 15.5,
+        "artDerVersicherung": "GESETZLICH"
+      }
+    },
+    "vorgabenPartner": {
+      "zahlweise": "MONATLICH",
+      "beitrag": "EUR 400"
+    },
+    "konfiguration": {
+      "gesetzlicheAbgabenKonfiguration": {
+        "abzugBerufseinsteigerBonusNettoberechnung": true,
+        "erhoehteHoechstbeitragEhegattenvertragVorhanden": false,
+        "foerderberechtigtVorgegebenKunde": false,
+        "foerderberechtigtVorgegebenPartner": false,
+        "vorgabeartMindestbeitragRiester": "vh78dfum0vzw04gfmgjdfuij4tv8kwz",
+        "tarifeFoerdervergleich": "Fiktiver Tarif",
+        "eigenbeitragDynamisierung": "UNBESCHRAENKT",
+        "kriteriumOptimierteAufteilung": "RENDITE",
+        "alternativeLoesung": false,
+        "inflationssatzPrivateKVVerwendung": "DEFAULT",
+        "kindergeldGetrenntVomSteuerDarstellen": false,
+        "privateKVundPflbeitragGesamt": true,
+        "leistungsdynamikVerrenteteKapital": 0,
+        "besoldungsDetails": true,
+        "wartezeitErfuelltBeamteVorgebbar": false,
+        "aufstiegBeamte": "PROGNOSTIZIERT",
+        "uebergangsregelung1992Beamte": true,
+        "bruttoVorjahresEinkommenVorgebbar": false,
+        "vorgabeGRV": "RENTENVERSICHERUNGSPFLICHTIG",
+        "kapitalbedarfAltersvorsorgeArt": "BARWERT_ALLER_LUECKEN",
+        "kapitalbedarfHinterblInvalArt": "ERSTE_LUECKE_BIS_PENSIONIERUNG",
+        "kindergeldUeberFuenfundzwanzigZulaessig": false,
+        "krankenVersorgungszielFallAbhaengig": false,
+        "mindestbeitragBeruecksichtigen": true,
+        "versorgungOedTagGenauRechnen": false,
+        "beamtenErhoehungsbetragVorgegeben": false,
+        "lohnsteuerInklPauschalsteuer": false,
+        "beamteVoruebergehendeErhoehungRuhegehaltssatzes": false,
+        "vlInEinkommenEnthalten": false,
+        "steuerAbzglZulageFuerFoerdervergleichBzwRiesterVorteilsrechner": false,
+        "ktgBeruecksichtigungPKV": true,
+        "grosseWitwenRenteBeantragt": true
+      },
+      "validierungKonfiguration": {
+        "mindestalter": {
+          "alterPruefen": false,
+          "alterNichtBesondererStatus": 0,
+          "alterBesondererStatus": 0
+        },
+        "hoechstalter": {
+          "alterPruefen": false,
+          "alterNichtBesondererStatus": 0,
+          "alterBesondererStatus": 0
+        },
+        "altersabstand": {
+          "alterPruefen": false,
+          "alterNichtBesondererStatus": 0,
+          "alterBesondererStatus": 0
+        }
+      }
+    }
+  }
+}
