@@ -1,7 +1,7 @@
 {
   "description": "Ein Beispiel, welches zu einer erfolgreichen Berechnung führt.",
   "value": {
-    "berechnungsdatum": "2020-12-02",
+    "berechnungsdatum": "2021-11-02",
     "interessent": {
       "geschlecht": "MAENNLICH",
       "geburtsdatum": "1980-01-02",
